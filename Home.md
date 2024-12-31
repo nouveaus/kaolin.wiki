@@ -1,4 +1,4 @@
-# Welcome to the kaolin wiki! 
+# Welcome to the Kaolin wiki! 
 
 This wiki will cover the general inner workings of how the OS works, from the boot process to the kernel.
 
