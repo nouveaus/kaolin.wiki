@@ -4,7 +4,6 @@ This wiki will cover the general inner workings of how the OS works, from the bo
 
 For quick access, use the custom sidebar.
 
-## Building
-
-## Contributing
+### [Building](https://github.com/nouveaus/kaolin/Building)
+### [Contributing](https://github.com/nouveaus/kaolin/Contributing)
 
