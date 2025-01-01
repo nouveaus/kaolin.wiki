@@ -36,10 +36,13 @@ The host system must have the following dependencies:
 
 A toolchain file must be created to ensure the cross compiler is used in the build process.
 
-An example toolchain file can be found [here](.
+An example toolchain file can be found [here](https://github.com/nouveaus/kaolin/blob/main/docs/kaolin_toolchain.cmake).
 
-After a toolchain file has been created, CMake should be configured with the
-`-DCMAKE_TOOLCHAIN_FILE=PATH_TO_TOOLCHAIN` flag so that the project builds correctly.
+CMake should then be configured to use the toolchain for the build process:
+```
+    $ cmake -S kaolin -B build -G Ninja -DCMAKE_TOOLCHAIN_FILE=PATH_TO_TOOLCHAIN
+``` 
+flag so that the project builds correctly.
 
 
 ## Configuring
