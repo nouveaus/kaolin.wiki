@@ -36,7 +36,7 @@ The host system must have the following dependencies:
 
 A toolchain file must be created to ensure the cross compiler is used in the build process.
 
-An example toolchain file can be found [here](https://github.com/nouveaus/kaolin/blob/main/docs/kaolin_toolchain.cmake).
+An example toolchain file can be found [here](https://raw.githubusercontent.com/wiki/nouveaus/kaolin/assets/example_kaolin_toolchain.cmake).
 
 CMake should then be configured to use the toolchain for the build process:
 
