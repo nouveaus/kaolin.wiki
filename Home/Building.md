@@ -12,7 +12,7 @@ your desired build tool (Ninja, Unix Makefiles, Xcode, etc.).
 
 2. Run CMake:
    ```
-   $ cmake -S kaolin -B build -G Ninja
+   $ cmake -S kaolin -B build -G Ninja -DCMAKE_TOOLCHAIN_FILE=TOOLCHAIN_PATH
    ```
 
 3. Build the project:
@@ -26,11 +26,21 @@ The host system must have the following dependencies:
 
 - CMake, at least version 3.28
   - A CMake generator, for example Ninja. To see a list of the available generators on your system, execute
+- An x86 cross compiler
+  - Instructions for building a cross compiler can be found [here](https://wiki.osdev.org/GCC_Cross-Compiler)
   ```
   $ cmake --help
   ```
 
 ## Toolchain requirements
+
+A toolchain file must be created to ensure the cross compiler is used in the build process.
+
+An example toolchain file can be found [here](.
+
+After a toolchain file has been created, CMake should be configured with the
+`-DCMAKE_TOOLCHAIN_FILE=PATH_TO_TOOLCHAIN` flag so that the project builds correctly.
+
 
 ## Configuring
 
