@@ -39,10 +39,10 @@ A toolchain file must be created to ensure the cross compiler is used in the bui
 An example toolchain file can be found [here](https://github.com/nouveaus/kaolin/blob/main/docs/kaolin_toolchain.cmake).
 
 CMake should then be configured to use the toolchain for the build process:
-    ```
-    $ cmake -S kaolin -B build -G Ninja -DCMAKE_TOOLCHAIN_FILE=PATH_TO_TOOLCHAIN
-    ``` 
-flag so that the project builds correctly.
+
+```
+$ cmake -S kaolin -B build -G Ninja -DCMAKE_TOOLCHAIN_FILE=PATH_TO_TOOLCHAIN
+``` 
 
 
 ## Configuring
