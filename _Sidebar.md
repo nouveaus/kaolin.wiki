@@ -3,7 +3,7 @@
 ## [Bootloader](https://github.com/nouveaus/kaolin/wiki/Bootloader)
 
 <details>
-<summary>## [Interrupts](https://github.com/nouveaus/kaolin/wiki/Interrupts)</summary><p>
+<summary><p>## [Interrupts](https://github.com/nouveaus/kaolin/wiki/Interrupts)</p></summary><p>
 
 blah blah
 
