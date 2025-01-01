@@ -1,13 +1,5 @@
-## [Home](https://github.com/nouveaus/kaolin/wiki)
+### [Home](https://github.com/nouveaus/kaolin/wiki)
 
-## [Bootloader](https://github.com/nouveaus/kaolin/wiki/Bootloader)
+### [Bootloader](https://github.com/nouveaus/kaolin/wiki/Bootloader)
 
-<details>
-<summary><p>## [Interrupts](https://github.com/nouveaus/kaolin/wiki/Interrupts)</p></summary><p>
-
-blah blah
-
-blah
-
-</p>
-</details>
+### [Interrupts](https://github.com/nouveaus/kaolin/wiki/Interrupts)
