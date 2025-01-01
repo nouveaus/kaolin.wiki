@@ -1,6 +1,8 @@
-## <p style="text-align: center;">Table of Contents</p>
+## [Table of Contents](https://github.com/nouveaus/kaolin/wiki)
 
 ### [Home](https://github.com/nouveaus/kaolin/wiki)
+[Building]
+[Contributing]
 
 ### [Bootloader](https://github.com/nouveaus/kaolin/wiki/Bootloader)
 

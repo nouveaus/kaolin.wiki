@@ -4,10 +4,6 @@ This wiki will cover the general inner workings of how the OS works, from the bo
 
 For quick access, use the custom sidebar.
 
-## Bootloader
-
-## Kernel Preparation
-
 ## Building
 
 ## Contributing
