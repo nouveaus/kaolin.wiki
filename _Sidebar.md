@@ -1,5 +1,5 @@
-# [Home](./Home.md)
+## [Home](https://github.com/nouveaus/kaolin/wiki)
 
-# [Bootloader](./Bootloader/Bootloader.md)
+## [Bootloader](https://github.com/nouveaus/kaolin/wiki/Bootloader)
 
-# [Interruppts](./Interrupts/Interrupts.md)
+## [Interrupts](https://github.com/nouveaus/kaolin/wiki/Interrupts)
