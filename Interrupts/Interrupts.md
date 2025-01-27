@@ -27,7 +27,9 @@ cpu_set_apic_base(cpu_get_apic_base());
 ```
 
 After thats done, we enable hardware enable the LAPIC by getting the APIC base `cpu_get_apic_base()`. This is done by reading the APIC registers by providing the APIC register address which is `0x1B` (`IA32_APIC_BASE_MSR_ENABLE`) and calling `rdmsr` (`cpu_get_msr(IA32_APIC_BASE_MSR, &eax, &edx)`) which reads the model specific registers (MSR) and writes them to the eax and edx variables.
+
 NOTE: We bitwise AND with LAPIC base address and `0xFFFFF000` to make it 4096 bytes aligned as its required.
+
 NOTE: `cpu_set_apic_base` can be replaced with BASE_LAPIC.
 ```
 static uintptr_t cpu_get_apic_base(void) {
@@ -38,6 +40,7 @@ static uintptr_t cpu_get_apic_base(void) {
 }
 ```
 Then we set the 12th bit of the LAPIC register using `cpu_set_apic_base`. This time we use the LAPIC base address (`LAPIC_VIRTUAL_ADDRESS` or `BASE_LAPIC` if virtual addressing is not used) + `IA32_APIC_BASE_MSR_ENABLE` (or bitwise OR) to access the register based on that given LAPIC.
+
 NOTE: edx is 0 because the higher bits are unused.
 ```
 static void cpu_set_apic_base(uintptr_t apic) {
