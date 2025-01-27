@@ -1,6 +1,6 @@
 # Stage 0
 
-## Extended Read Sectors
+## Extended Read Sectors From Drive
 When we want to load sectors to be able to execute/read the data stored in the image,
 we need to specify how the number of sectors to read. First we need to specify the destination
 by setting `dap_dest` (dword) after which we specify the sectors to read, and finally, the start
@@ -29,6 +29,27 @@ Below, this is how LBA would be translated into Cylinder-head-sector (CHS) addre
 ![image](https://github.com/user-attachments/assets/b6c57de3-196f-4a79-bf6b-9e67d141787a)
 
 ### disk_load_lba function
+The parameters for Extended Read Sectors From Drive are stored in the Disk Address Packet (DAP) data structure (seen below).
+```
+dap:
+	; size of DAP
+	db	0x10
+	; unused
+	db	0
+dap_sectors:
+	; sectors to read. some BIOSes are limited to a single signed byte (127)
+	dw	0
+dap_dest:
+	; destination address
+	dd	0
+dap_lba:
+	; little-endian start of LBA address to read. 0-indexed
+	dd	0
+	dd	0
+```
+Here, the function will attempt to call the bios service. If unsuccessful, the carry bit
+will be set thereby causing it to print an error (`.disk_lba_err`).
+
 NOTE: dl is commented out as its assumed it will never change (dl is initialised to 0 on boot).
 ```
 ; dl = drive index
@@ -47,3 +68,4 @@ disk_load_lba:
 	popa
 	ret
 ```
+
